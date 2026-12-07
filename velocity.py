@@ -1,5 +1,5 @@
 # Final velocity of a free falling object after given time
-gravity = 1.11
+gravity = 1.62
 time = 2.0
 velocity = gravity * time
 print("After", time, "s a free falling object reaches", velocity, "m/s")
