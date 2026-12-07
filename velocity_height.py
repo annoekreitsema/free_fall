@@ -1,8 +1,9 @@
 # Final velocity of an object dropped from a given height v = sqrt(2 * h * g)
-gravity = 9.81
+gravity = 3.73
 height = 20
 import math
 velocity = math.sqrt(2 * gravity * height)
-print("A stone dropped from", height, "m hits the Earth's surface at", velocity, "m/s")
+print("A stone dropped from", height, "m hits Mars surface at", velocity, "m/s")
 velocity_kmh = velocity * 3.6
 print("or", velocity_kmh, "km/h")
+print("test")
